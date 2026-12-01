@@ -893,10 +893,6 @@ onMounted(() => {
 
   @media (max-width: $medium-screen) {
     padding-bottom: 46px;
-
-    &:last-child {
-      display: none;
-    }
   }
 }
 
